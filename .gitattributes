@@ -1,0 +1,7 @@
+# 统一换行与文本判定，避免 Windows 下 CRLF 造成的无谓 diff
+* text=auto
+*.png binary
+*.dta binary
+*.rtf -text
+*.csv text eol=lf
+*.do text eol=crlf
